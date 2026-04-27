@@ -1,0 +1,17 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python \"C:\\Users\\ASUS\\.claude\\skills\\task-memory\\task_memory.py\" autostart",
+            "timeout": 10,
+            "statusMessage": "Starting task memory session..."
+          }
+        ]
+      }
+    ]
+  }
+}

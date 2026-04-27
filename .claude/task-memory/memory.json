@@ -1,0 +1,153 @@
+{
+  "tasks": [
+    {
+      "id": "task_20260419_002128",
+      "description": "AI资讯网站开发",
+      "steps": [
+        {
+          "id": "step_1",
+          "description": "完成基础设置",
+          "status": "completed",
+          "created_at": "2026-04-19T00:21:28.418121",
+          "updated_at": "2026-04-19T00:38:03.963173",
+          "note": "已完成Next.js项目初始化"
+        },
+        {
+          "id": "step_2",
+          "description": "实现数据抓取",
+          "status": "completed",
+          "created_at": "2026-04-19T00:21:28.418121",
+          "updated_at": "2026-04-19T00:39:30.000000",
+          "note": "数据抓取功能已实现：GitHub API搜索和RSS解析，支持缓存和错误处理"
+        },
+        {
+          "id": "step_3",
+          "description": "开发前端界面",
+          "status": "completed",
+          "created_at": "2026-04-19T00:21:28.418121",
+          "updated_at": "2026-04-19T00:57:03.197489",
+          "note": "前端界面已开发完成：响应式设计、黑暗模式、数据展示统计，网站运行正常"
+        },
+        {
+          "id": "step_4",
+          "description": "配置自动更新",
+          "status": "completed",
+          "created_at": "2026-04-19T00:21:28.418121",
+          "updated_at": "2026-04-19T01:09:22.573337",
+          "note": "用户反馈资讯太多（36条），需要精简到15条精选内容"
+        }
+      ],
+      "created_at": "2026-04-19T00:21:28.418121",
+      "updated_at": "2026-04-19T01:09:22.573337",
+      "status": "completed"
+    },
+    {
+      "id": "task_20260419_002431",
+      "description": "测试任务切换",
+      "steps": [
+        {
+          "id": "step_1",
+          "description": "步骤1",
+          "status": "completed",
+          "created_at": "2026-04-19T00:24:31.463790",
+          "updated_at": "2026-04-19T00:35:16.073622",
+          "note": "数据抓取功能已实现：GitHub API和RSS解析，支持缓存和错误处理"
+        },
+        {
+          "id": "step_2",
+          "description": "步骤2",
+          "status": "pending",
+          "created_at": "2026-04-19T00:24:31.463790",
+          "updated_at": "2026-04-19T00:24:31.463790"
+        }
+      ],
+      "created_at": "2026-04-19T00:24:31.463790",
+      "updated_at": "2026-04-19T00:35:16.073622",
+      "status": "active"
+    },
+    {
+      "id": "task_20260419_010856",
+      "description": "优化AI资讯筛选",
+      "steps": [
+        {
+          "id": "step_1",
+          "description": "分析当前数据量问题",
+          "status": "completed",
+          "created_at": "2026-04-19T01:08:56.478966",
+          "updated_at": "2026-04-19T01:10:12.826771",
+          "note": "用户反馈资讯太多（36条），需要精简到15条精选内容"
+        },
+        {
+          "id": "step_2",
+          "description": "设计筛选策略",
+          "status": "completed",
+          "created_at": "2026-04-19T01:08:56.478966",
+          "updated_at": "2026-04-19T01:21:30.282001",
+          "note": "采用方案2（分类平衡）：GitHub取前8个星标最高，RSS取前7个最新，共15条"
+        },
+        {
+          "id": "step_3",
+          "description": "实现筛选算法",
+          "status": "completed",
+          "created_at": "2026-04-19T01:08:56.478966",
+          "updated_at": "2026-04-19T01:38:26.075163",
+          "note": "已修改fetchData.ts实现分类平衡算法：GitHub前8+RSS前7，共15条精选内容"
+        },
+        {
+          "id": "step_4",
+          "description": "测试优化效果",
+          "status": "completed",
+          "created_at": "2026-04-19T01:08:56.478966",
+          "updated_at": "2026-04-19T02:01:22.353803",
+          "note": "测试通过：API返回15条数据（8GitHub+7RSS），前端显示'精选15条'提示，统计信息正确"
+        }
+      ],
+      "created_at": "2026-04-19T01:08:56.478966",
+      "updated_at": "2026-04-19T02:01:22.353803",
+      "status": "completed"
+    },
+    {
+      "id": "task_20260419_052802",
+      "description": "实现task-memory可视化网页",
+      "steps": [
+        {
+          "id": "step_1",
+          "description": "设计HTTP服务器API",
+          "status": "completed",
+          "created_at": "2026-04-19T05:28:02.213933",
+          "updated_at": "2026-04-19T05:28:27.289234",
+          "note": "已实现HTTP服务器，包含API端点：/api/tasks, /api/stats, /api/tasks/<id>"
+        },
+        {
+          "id": "step_2",
+          "description": "实现Web可视化界面",
+          "status": "completed",
+          "created_at": "2026-04-19T05:28:02.213933",
+          "updated_at": "2026-04-19T05:28:31.948452",
+          "note": "已创建Web可视化界面，支持实时数据更新、自动刷新和响应式设计"
+        },
+        {
+          "id": "step_3",
+          "description": "测试服务器功能",
+          "status": "completed",
+          "created_at": "2026-04-19T05:28:02.213933",
+          "updated_at": "2026-04-19T05:28:37.012287",
+          "note": "HTTP服务器已成功启动在localhost:8000，所有API端点正常工作，Web界面可访问"
+        },
+        {
+          "id": "step_4",
+          "description": "文档整理",
+          "status": "completed",
+          "created_at": "2026-04-19T05:28:02.213933",
+          "updated_at": "2026-04-19T05:28:41.808290",
+          "note": "已完成实现文档，任务可视化网页可通过 http://localhost:8000 访问"
+        }
+      ],
+      "created_at": "2026-04-19T05:28:02.213933",
+      "updated_at": "2026-04-19T05:28:41.808290",
+      "status": "completed"
+    }
+  ],
+  "current_task_id": "task_20260419_052802",
+  "current_step_index": 3
+}

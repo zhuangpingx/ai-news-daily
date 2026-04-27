@@ -1,0 +1,39 @@
+name: Daily Data Update
+
+on:
+  schedule:
+    # 每天UTC时间0点运行（北京时间8点）
+    - cron: '0 0 * * *'
+  workflow_dispatch: # 允许手动触发
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v4
+
+    - name: Setup Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '20'
+        cache: 'npm'
+
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Run data update script
+      env:
+        GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      run: node scripts/update-data.js
+
+    - name: Notify success (可选)
+      if: success()
+      run: |
+        echo "Daily data update completed successfully on $(date)"
+
+    - name: Notify failure (可选)
+      if: failure()
+      run: |
+        echo "Daily data update failed on $(date)" >&2
